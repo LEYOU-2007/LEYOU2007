@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>乐莜 - 个人教学主页</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <nav class="navbar reveal">
+        <div class="nav-container">
+            <a href="#hero" class="nav-school">郑州信息科技职业学院</a>
+            
+            <ul class="nav-menu">
+                <li><a href="#about">关于</a></li>
+                <li><a href="#courses">课程</a></li>
+                <li><a href="#stats">数据</a></li>
+                <li><a href="#contact">联系</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="hero" class="hero reveal">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <p class="hero-hello">你好，我是</p>
+            <h1 class="hero-name">乐莜</h1>
+            <p class="hero-sub">郑信科 · 信息工程与人工智能学院</p>
+            <p class="hero-desc">信息安全技术应用学生，专注网页设计、Web安全与网络攻防技术分享。</p>
+            <div class="hero-buttons">
+                <a href="#courses" class="btn primary">查看课程</a>
+                <a href="#contact" class="btn outline">联系我</a>
+            </div>
+            <div class="hero-tags">
+                <span>网页设计</span>
+                <span>Web安全</span>
+                <span>网络攻防</span>
+            </div>
+        </div>
+        <a href="#about" class="scroll-hint">向下滚动</a>
+    </section>
+
+    <section id="about" class="section reveal">
+        <div class="container">
+            <h2 class="section-title">关于我</h2>
+            <div class="about-wrapper">
+                <div class="about-image">
+                    <img src="images/z.png" alt="乐莜个人照片" />
+                    <div class="about-image-border"></div>
+                </div>
+                <div class="about-card">
+                    <h3>个人简介</h3>
+                    <p>我是乐莜，就读于郑信科信息工程与人工智能学院，信息安全技术应用专业。目前入学一年，持续围绕网页设计、Web安全和网络攻防技术开展学习与分享。</p>
+                    <p>我喜欢把复杂技术拆成清晰步骤，也重视理论基础、安全规范与实操训练的结合。</p>
+                    <ul class="about-list">
+                        <li>网页设计：页面结构、样式布局、响应式实现</li>
+                        <li>Web安全：漏洞原理、风险识别、防护方法</li>
+                        <li>网络攻防：渗透思路、靶场练习、安全意识</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="courses" class="section reveal">
+        <div class="container">
+            <h2 class="section-title">我的课程</h2>
+            <div class="course-grid">
+                <div class="course-card">
+                    <div class="course-icon">01</div>
+                    <h3>网页设计</h3>
+                    <p>学习网页结构、样式布局、响应式开发，建立清晰的前端实现思路。</p>
+                    <ul>
+                        <li>HTML 页面结构</li>
+                        <li>CSS 布局与美化</li>
+                        <li>响应式基础</li>
+                    </ul>
+                </div>
+                <div class="course-card">
+                    <div class="course-icon">02</div>
+                    <h3>Web安全</h3>
+                    <p>了解常见 Web 风险、漏洞原理与防护方案，培养安全开发意识。</p>
+                    <ul>
+                        <li>常见漏洞原理</li>
+                        <li>风险识别方法</li>
+                        <li>安全防护规范</li>
+                    </ul>
+                </div>
+                <div class="course-card">
+                    <div class="course-icon">03</div>
+                    <h3>网络攻防技术</h3>
+                    <p>从网络基础到渗透测试思路，结合靶场练习提升实战分析能力。</p>
+                    <ul>
+                        <li>网络基础</li>
+                        <li>渗透测试思路</li>
+                        <li>靶场实操训练</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="stats" class="section reveal">
+        <div class="container">
+            <h2 class="section-title">数据统计</h2>
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-media"><img src="images/gallery-1.jpg" alt="入学学习插画" /></div>
+                    <div class="stat-number" data-target="1">0</div>
+                    <div class="stat-unit">年</div>
+                    <div class="stat-label">入学学习</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-media"><img src="images/gallery-2.jpg" alt="老师团队插画" /></div>
+                    <div class="stat-number" data-target="30">0</div>
+                    <div class="stat-unit">+</div>
+                    <div class="stat-label">老师</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-media"><img src="images/gallery-3.jpg" alt="课程内容插画" /></div>
+                    <div class="stat-number" data-target="25">0</div>
+                    <div class="stat-unit">+</div>
+                    <div class="stat-label">课程</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section reveal">
+        <div class="container">
+            <h2 class="section-title">联系方式</h2>
+            <div class="contact-wrapper">
+                <div class="contact-card">
+                    <h3>联系我</h3>
+                    <p>如果你对网页设计、Web安全或网络攻防课程感兴趣，可以通过邮箱联系我。</p>
+                    <a href="mailto:2706137608@qq.com" class="contact-email">2706137608@qq.com</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 乐莜 · 郑信科 · 信息工程与人工智能学院</p>
+    </footer>
+
+    <button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
